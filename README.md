@@ -13,6 +13,17 @@
 
 ---
 
+### 🌍 Open-Source Contributions
+
+Bug fixes merged into other projects:
+
+- **[OpenPDF](https://github.com/LibrePDF/OpenPDF/pull/1933)** (Java): a changed form font, size or color is now stored on the field itself
+- **[docx](https://github.com/dolanmiu/docx/pull/4033)** (TypeScript): line breaks are kept when replacing text
+- **[node-cron](https://github.com/node-cron/node-cron/pull/665)** (TypeScript): stopping a task also cancels its delayed runs
+- **[cron-parser](https://github.com/harrisiirak/cron-parser/pull/514)** (TypeScript): a mistyped timezone no longer goes unnoticed
+
+---
+
 ### 🛠️ Tech Stack
 
 **Languages**
