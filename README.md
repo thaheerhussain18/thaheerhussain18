@@ -15,10 +15,10 @@
 
 ### 🌍 Open-Source Contributions
 
-Bug fixes merged into other projects:
+Fixes and additions merged into other projects:
 
-- **[JSqlParser](https://github.com/JSQLParser/JSqlParser/pull/3043)** (Java): INSERT statements keep the right column names for fields and array items
-- **[OpenPDF](https://github.com/LibrePDF/OpenPDF/pull/1933)** (Java): a changed form font, size or color is now stored on the field itself
+- **[JSqlParser](https://github.com/JSQLParser/JSqlParser/pulls?q=is%3Apr+is%3Amerged+author%3Athaheerhussain18)** (Java), five changes: INSERT statements keep the right column names, and more DB2 SQL is read (`OPTIMIZE FOR`, isolation levels on UPDATE and DELETE, lock clauses, `FINAL TABLE`)
+- **[OpenPDF](https://github.com/LibrePDF/OpenPDF/pulls?q=is%3Apr+is%3Amerged+author%3Athaheerhussain18)** (Java), two changes: table cells no longer disappear from the PDF, and a changed form font, size or color is stored on the field
 - **[docx](https://github.com/dolanmiu/docx/pull/4033)** (TypeScript): line breaks are kept when replacing text
 - **[node-cron](https://github.com/node-cron/node-cron/pull/665)** (TypeScript): stopping a task also cancels its delayed runs
 - **[cron-parser](https://github.com/harrisiirak/cron-parser/pull/514)** (TypeScript): a mistyped timezone no longer goes unnoticed
@@ -49,11 +49,6 @@ Bug fixes merged into other projects:
 ---
 
 ### 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=thaheerhussain18&show_icons=true&theme=default&hide_border=true" alt="GitHub Stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thaheerhussain18&layout=compact&hide_border=true" alt="Top Languages"/>
-</p>
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=thaheerhussain18&hide_border=true" alt="GitHub Streak"/>
