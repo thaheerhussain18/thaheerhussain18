@@ -19,7 +19,7 @@ Fixes and additions merged into other projects:
 
 - **[JSqlParser](https://github.com/JSQLParser/JSqlParser/pulls?q=is%3Apr+is%3Amerged+author%3Athaheerhussain18)** (Java), five changes: INSERT statements keep the right column names, and more DB2 SQL is read (`OPTIMIZE FOR`, isolation levels on UPDATE and DELETE, lock clauses, `FINAL TABLE`)
 - **[OpenPDF](https://github.com/LibrePDF/OpenPDF/pulls?q=is%3Apr+is%3Amerged+author%3Athaheerhussain18)** (Java), two changes: table cells no longer disappear from the PDF, and a changed form font, size or color is stored on the field
-- **[docx](https://github.com/dolanmiu/docx/pull/4033)** (TypeScript): line breaks are kept when replacing text
+- **[docx](https://github.com/dolanmiu/docx/pulls?q=is%3Apr+is%3Amerged+author%3Athaheerhussain18)** (TypeScript), two changes: line breaks are kept when replacing text, and floating images stack in the right order
 - **[node-cron](https://github.com/node-cron/node-cron/pull/665)** (TypeScript): stopping a task also cancels its delayed runs
 - **[cron-parser](https://github.com/harrisiirak/cron-parser/pull/514)** (TypeScript): a mistyped timezone no longer goes unnoticed
 
