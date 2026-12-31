@@ -15,7 +15,7 @@
 
 ### 🌍 Open-Source Contributions
 
-Fixes and additions merged into other projects:
+12 pull requests with fixes and additions, merged into other projects:
 
 - **[JSqlParser](https://github.com/JSQLParser/JSqlParser/pulls?q=is%3Apr+is%3Amerged+author%3Athaheerhussain18)** (Java), five changes: INSERT statements keep the right column names, and more DB2 SQL is read (`OPTIMIZE FOR`, isolation levels on UPDATE and DELETE, lock clauses, `FINAL TABLE`)
 - **[OpenPDF](https://github.com/LibrePDF/OpenPDF/pulls?q=is%3Apr+is%3Amerged+author%3Athaheerhussain18)** (Java), two changes: table cells no longer disappear from the PDF, and a changed form font, size or color is stored on the field
